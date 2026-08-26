@@ -1,0 +1,2 @@
+# End-to-End-Data-Acquisition-Cleaning-and-Preprocessing-Framework
+Comprehensive report on Week 1 Data Acquisition, Cleaning, and Preprocessing using the California Housing dataset. Details programmatic acquisition, missing value imputation via KNN, IQR Winsorization for outliers, string standardization, One-Hot Encoding, and Z-score scaling. Includes Python code, visual context, and impact analysis.
